@@ -2,6 +2,9 @@ using Discord;
 using Discord.WebSocket;
 using System;
 using System.Threading.Tasks;
+using System.Text.RegularExpressions;
+using Events;
+
 
 public class MessageHandler
 {
@@ -28,8 +31,19 @@ public class MessageHandler
 	
             await message.Channel.SendMessageAsync(embed: embed);
         }
+
+        await DSSubmissions.DSSubmissionAsync(message, _client);
+        
     }
-}
+
+    private async Task HandleButtonAsync(SocketMessageComponent component){
+        if(component.Data.CustomId == "deny_submission"){
+            return;
+        } else if (component.Data.CustomId == "approve_submission"){
+            return;
+        }
+    }
+} 
 
 
 

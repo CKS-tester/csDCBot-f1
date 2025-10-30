@@ -1,4 +1,8 @@
 config.json
+ApproveHandler.cs
+DenyHandler.cs
+ApproveHandler.txt
+DenyHandler.txt
 *.env
 
 bin/
