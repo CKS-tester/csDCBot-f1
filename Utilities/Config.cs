@@ -19,7 +19,7 @@ public class Config
                 GuildId = 0
             };
             File.WriteAllText(path, JsonSerializer.Serialize(defaultConfig, new JsonSerializerOptions { WriteIndented = true }));
-            Console.WriteLine("⚠️ Created default config.json. Please fill in your token and guild ID, then restart the bot.");
+            Console.WriteLine("Fill in config.json!");
             Environment.Exit(0);
         }
 
