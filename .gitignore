@@ -1,0 +1,9 @@
+config.json
+*.env
+
+bin/
+obj/
+.vscode/
+*.user
+*.exe
+*.dll

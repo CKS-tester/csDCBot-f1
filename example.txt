@@ -1,0 +1,13 @@
+using Discord.Interactions;
+using System.Threading.Tasks;
+
+public class /*CommandName*/ : InteractionModuleBase<SocketInteractionContext>
+{
+    [SlashCommand("command", "description")]
+    public async Task /*name*/Async(
+        [summary("field label", "Description")] /*type*/ /*name*/
+    )
+    {
+        await RespondAsync(/*Response*/);
+    }
+}
