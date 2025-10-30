@@ -52,8 +52,6 @@ _client.InteractionCreated += async (interaction) =>
         _client.Ready += ReadyAsync;
         
         await _client.LoginAsync(TokenType.Bot, _config.Token);
-
-        _client.MessageReceived += MessageReceivedAsync;
         
         await _client.StartAsync();
 

@@ -26,3 +26,4 @@
 /home/coding_some/csDCBot/obj/Debug/net8.0/csDCBot.pdb
 /home/coding_some/csDCBot/obj/Debug/net8.0/csDCBot.genruntimeconfig.cache
 /home/coding_some/csDCBot/obj/Debug/net8.0/ref/csDCBot.dll
+/home/coding_some/csDCBot/obj/Debug/net8.0/csDCBot.sourcelink.json
