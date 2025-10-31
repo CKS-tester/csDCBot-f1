@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("csDCBot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af881c2f9d1e82e729957798bed291d7462f035b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f8cdd48fef93450f19f3ca3689ea693f2ac32a13")]
 [assembly: System.Reflection.AssemblyProductAttribute("csDCBot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("csDCBot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
