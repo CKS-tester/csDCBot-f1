@@ -18,7 +18,7 @@ public class Bot
         _config = Config.Load();
 
 
-
+        //gateways
 		_client = new DiscordSocketClient(new DiscordSocketConfig
 		{
     		GatewayIntents = GatewayIntents.AllUnprivileged | GatewayIntents.MessageContent,
@@ -35,6 +35,7 @@ public class Bot
             .AddSingleton(_commands)
             .BuildServiceProvider();
 
+//interactions
 _client.InteractionCreated += async (interaction) =>
 {
     try
@@ -51,16 +52,16 @@ _client.InteractionCreated += async (interaction) =>
         
         _client.Ready += ReadyAsync;
         
-        await _client.LoginAsync(TokenType.Bot, _config.Token);
+        await _client.LoginAsync(TokenType.Bot, _config.Token); //login
         
         await _client.StartAsync();
 
-        
+        //add commands
         await _commands.AddModulesAsync(System.Reflection.Assembly.GetEntryAssembly(), _services);
 
-        new MessageHandler(_client);
+        new MessageHandler(_client, _config); //message dsiturbor connection for event based stuff
 
-        await Task.Delay(-1);
+        await Task.Delay(-1); //run till stopped
     }
 
     private Task LogAsync(LogMessage log)
@@ -73,8 +74,9 @@ _client.InteractionCreated += async (interaction) =>
     {
         ulong guildId = _config.GuildId;
         var guild = _client.GetGuild(guildId);
-        await _commands.RegisterCommandsToGuildAsync(guild.Id);
+        await _commands.RegisterCommandsToGuildAsync(guild.Id); //register commands to guild, avoid wait time
 
         Console.WriteLine($"{_client.CurrentUser} is connected and commands are registered!");
+        Console.WriteLine($"---==={_client.CurrentUser}===---\nC# Discord bot made by CodingKnowingSome\n2025 OCtober, and going on.\nPlease  report bugs to me.\nHave a good time using the bot!\n---==={_client.CurrentUser}===---");
     }
 }

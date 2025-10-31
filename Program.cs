@@ -1,4 +1,6 @@
-﻿using System;
+﻿//initiate the bot
+
+using System;
 using System.Threading.Tasks;
 
 class Program

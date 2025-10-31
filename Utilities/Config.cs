@@ -6,6 +6,8 @@ public class Config
 {
     public string Token { get; set; } = "";
     public ulong GuildId { get; set; }
+    public ulong DSSubmit { get; set; } 
+    public ulong GradeChannel { get; set; }
 
     public static Config Load()
     {
