@@ -28,12 +28,11 @@ public class MessageHandler
         } else if (message.Channel.Id != _config.DSSubmit && message.Channel.Id != _config.GradeChannel){
             await Gravity.EERibAsync(message);
             await Furious.FuriosAsync(message);
+            await Quote.WorkedAsync(message);
             return;
         } else {
             return;
         }
-        return;
-        
     }
 } 
 

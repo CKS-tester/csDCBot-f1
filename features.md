@@ -3,6 +3,7 @@ Moderation:
 >Ban and unban
 >Mute and unmute
 >Kick
+>Role and remove role
 
 Fun:
 >Furios in message -> send a fuiruos cat gif
@@ -11,5 +12,5 @@ Fun:
 >ping
 >getpinged -> ping someone through the bot
 
-Last Edited: _CodingKnowingSome_ | _2025/10/31_
-Edited: NA
+Last Edited: _CodingKnowingSome_ | _2025/11/02_
+Edited: CodingKnowingSome | 2025/10/31

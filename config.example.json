@@ -1,0 +1,6 @@
+{
+  "Token": "BotToken",
+  "GuildId": "YourGuildID",
+  "GradeChannel": "DS grade channel",
+  "DSSubmit": "DSSubmission channel"
+}

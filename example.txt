@@ -1,5 +1,6 @@
 using Discord.Interactions;
 using System.Threading.Tasks;
+using Discord;
 
 public class /*CommandName*/ : InteractionModuleBase<SocketInteractionContext>
 {
@@ -8,6 +9,6 @@ public class /*CommandName*/ : InteractionModuleBase<SocketInteractionContext>
         [summary("field label", "Description")] /*type*/ /*name*/
     )
     {
-        await RespondAsync(/*Response*/);
+        Cheks, responses, wrapped in try, then catch
     }
 }

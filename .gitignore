@@ -11,3 +11,6 @@ obj/
 *.user
 *.exe
 *.dll
+*.suo
+*.log
+*.tmp
