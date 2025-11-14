@@ -5,7 +5,7 @@ Before you do anything, please read the guide below, to ensure smooth collaborat
 #Contribution Guide
 ##How to
 1. Fork the repo and clone it to your machine
-2. Create a new branch for yourself: git checkout -b feature/your-feature-name
+2. Create a new branch for yourself: git checkout -b feature/your-feature-name, or in teh GitHub branch menu.
 3. Create your feature, make your changes
 4. Commit and push to your branch
 5. Open a pull request
