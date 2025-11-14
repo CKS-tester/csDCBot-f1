@@ -5,7 +5,7 @@ Before you do anything, please read the guide below, to ensure smooth collaborat
 #Contribution Guide
 ##How to
 1. Fork the repo and clone it to your machine
-2. Create a new branch for yourself: ```bash    git checkout -b feature/your-feature-name
+2. Create a new branch for yourself: git checkout -b feature/your-feature-name
 3. Create your feature, make your changes
 4. Commit and push to your branch
 5. Open a pull request
@@ -33,10 +33,10 @@ Before you do anything, please read the guide below, to ensure smooth collaborat
 
 ###Pull request
 ####Before
-1. Test your features locally, only submti working code
+1. Test your features locally, only submit working code
 2. Reread your code, refactor, make it clean
 ####Pull request
-1. Should target "main" for now
+1. Should target "dev" for now
 2. Describe clearly what is changed, why, where.
 3. Use the appropriate label
 4. If it changes the bot output, or adds new, include screenshots
@@ -50,7 +50,7 @@ Before you do anything, please read the guide below, to ensure smooth collaborat
 
 ##Communication
 - If any question or problem comes up, open an issue.
-- Better to askthen submit something wrong
+- Better to ask then submit something wrong
 
 #Thank you!
 Thank you for your time. We appriciate every bit of help. 
